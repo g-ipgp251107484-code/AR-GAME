@@ -1,0 +1,10 @@
+{
+  "name": "Habitat Haiwan AR",
+  "description": "Permainan pembelajaran AR interaktif berasaskan pengecaman tangan (Hand Tracking) untuk murid mengenali habitat haiwan.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
